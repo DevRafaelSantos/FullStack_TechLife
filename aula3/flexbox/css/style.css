@@ -1,0 +1,36 @@
+.flex{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  /* justify-content: center; */
+}
+/* 
+h2{flex: 0 1 1;} */
+
+.grid{
+  margin-top: 50px;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, auto));
+}
+
+
+
+
+
+
+
+
+
+/*ESTILOS GERAIS*/
+body{
+  margin: 0;
+}
+h2{
+  background: #e7e7e7;
+  border: 1px solid #d7d7d7;
+  padding: 20px;
+  margin: 0;
+  /* width: 250px; */
+  text-align: center;
+}

@@ -1,0 +1,33 @@
+body{
+  font-family: Arial;
+}
+
+h1{
+  text-align: center;
+}
+
+.grid{
+  background-color: aquamarine;
+  height: 800px;
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  gap: 20px;
+  /* align-content: start;
+  justify-content: end; */
+  place-content: /*align=*/start /*justify=*/space-between;
+}
+
+.item{
+  background:#f7f7f7;
+  border: 1px solid #e7e7e7;  
+  border-radius: 4px;
+}
+
+.comprar{
+  background: #a8f;
+  color: #103;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  display: inline-block;
+}
